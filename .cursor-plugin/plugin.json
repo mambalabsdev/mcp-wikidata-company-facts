@@ -1,0 +1,45 @@
+{
+  "name": "mcp-wikidata-company-facts",
+  "displayName": "Wikidata Company Facts",
+  "version": "1.0.0",
+  "description": "MCP server for Wikidata Company Facts: company facts by name, domain, or Wikidata ID.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com"
+  },
+  "homepage": "https://mambabuilt.com",
+  "repository": "https://github.com/mambalabsdev/mcp-wikidata-company-facts",
+  "license": "MIT",
+  "category": "productivity",
+  "tags": [
+    "wikidata",
+    "company-data",
+    "firmographics",
+    "enrichment",
+    "lei",
+    "stock-ticker",
+    "subsidiaries",
+    "parent-company",
+    "clay",
+    "scraper",
+    "apify",
+    "mcp"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "wikidata",
+    "company-data",
+    "firmographics",
+    "enrichment",
+    "lei",
+    "stock-ticker",
+    "subsidiaries",
+    "parent-company",
+    "clay",
+    "scraper",
+    "apify",
+    "mcp"
+  ],
+  "mcpServers": ".mcp.json"
+}

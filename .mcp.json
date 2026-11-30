@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "mamba-wikidata-company-facts": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-wikidata-company-facts"
+      ],
+      "env": {
+        "APIFY_TOKEN": "your-apify-token"
+      }
+    }
+  }
+}
