@@ -1,7 +1,7 @@
 {
   "name": "mcp-wikidata-company-facts",
   "displayName": "Wikidata Company Facts",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "MCP server for Wikidata Company Facts: company facts by name, domain, or Wikidata ID.",
   "author": {
     "name": "Mamba Labs",
