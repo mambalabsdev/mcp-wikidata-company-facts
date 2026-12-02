@@ -1,6 +1,6 @@
 {
   "name": "@mambalabsdev/mcp-wikidata-company-facts",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "MCP server for Wikidata Company Facts: company facts by name, domain, or Wikidata ID.",
   "type": "module",
   "bin": {
