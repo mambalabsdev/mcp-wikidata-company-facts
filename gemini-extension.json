@@ -1,0 +1,25 @@
+{
+  "name": "mcp-wikidata-company-facts",
+  "version": "1.0.3",
+  "description": "MCP server for Wikidata Company Facts: company facts by name, domain, or Wikidata ID.",
+  "mcpServers": {
+    "mcp-wikidata-company-facts": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-wikidata-company-facts"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${APIFY_TOKEN}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "APIFY_TOKEN",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "envVar": "APIFY_TOKEN",
+      "sensitive": true
+    }
+  ]
+}
