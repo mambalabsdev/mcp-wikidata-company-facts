@@ -1,0 +1,54 @@
+{
+  "name": "mamba-wikidata-company-facts",
+  "displayName": "Wikidata Company Facts",
+  "version": "1.0.3",
+  "description": "MCP server for Wikidata Company Facts: company facts by name, domain, or Wikidata ID.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/wikidata-company-facts",
+  "repository": "https://github.com/mambalabsdev/mcp-wikidata-company-facts",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "wikidata",
+    "company-data",
+    "firmographics",
+    "enrichment",
+    "lei",
+    "stock-ticker",
+    "subsidiaries",
+    "parent-company",
+    "clay",
+    "scraper",
+    "apify",
+    "mcp"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mambabuilt.com/servers/wikidata-company-facts",
+  "supportUrl": "https://github.com/mambalabsdev/mcp-wikidata-company-facts/issues",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "mamba-wikidata-company-facts": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-wikidata-company-facts@1.0.3"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}
