@@ -211,7 +211,7 @@ server.registerTool(
   {
     title: "Look up company facts on Wikidata",
     description:
-      "Look up companies on Wikidata by company name, website domain, or Wikidata ID. Returns one row per company with legal name, website, founded date, headquarters, country, industry, parent, subsidiaries, founders, CEO, employees, revenue, stock tickers, LEI, ISIN, and Crunchbase, LinkedIn, and Wikipedia links, plus how the match was made. Inputs with no match return a free row.",
+      "Look up companies on Wikidata by company name, website domain, or Wikidata ID. Returns one row per company with legal name, website, founded date, headquarters, country, industry, parent, subsidiaries, founders, CEO, employees with the prior dated count and percent change, revenue, stock tickers, LEI, ISIN, SEC CIK, OpenCorporates ID, and Crunchbase, LinkedIn, and Wikipedia links, plus how the match was made. Inputs with no match return a free row.",
     annotations: {
       title: "Look up company facts on Wikidata",
       readOnlyHint: true,

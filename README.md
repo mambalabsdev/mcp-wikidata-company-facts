@@ -18,7 +18,7 @@ An MCP server for the Mamba Labs Wikidata Company Facts actor on Apify. Wikidata
 
 ## What it does
 
-Takes company names, website domains, or Wikidata IDs and returns one row per company found on Wikidata: legal name, website, founded, headquarters, industry, parent and subsidiaries, founders, CEO, employees, revenue, tickers, and identifiers.
+Takes company names, website domains, or Wikidata IDs and returns one row per company found on Wikidata: legal name, website, founded, headquarters, industry, parent and subsidiaries, founders, CEO, employees with headcount change since the prior dated count, revenue, tickers, and identifiers including SEC CIK and OpenCorporates ID.
 
 All of the work runs on Apify. This package is a thin client that starts the actor run, waits for it, and hands back the dataset rows.
 
