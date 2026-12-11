@@ -4,6 +4,8 @@
 
 An MCP server for the Mamba Labs Wikidata Company Facts actor on Apify. Wikidata company facts as rows.
 
+![Wikidata Company Facts output sample](docs/screenshots/wikidata-company-facts.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
