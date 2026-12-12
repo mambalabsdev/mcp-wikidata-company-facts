@@ -1,7 +1,7 @@
 {
   "name": "mamba-wikidata-company-facts",
   "displayName": "Wikidata Company Facts",
-  "version": "1.0.3",
+  "version": "1.0.5",
   "description": "MCP server for Wikidata Company Facts: company facts by name, domain, or Wikidata ID.",
   "author": {
     "name": "Mamba Labs",
@@ -44,7 +44,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-wikidata-company-facts@1.0.3"
+        "@mambalabsdev/mcp-wikidata-company-facts@1.0.5"
       ],
       "env": {
         "APIFY_TOKEN": "${user_config.apify_token}"
